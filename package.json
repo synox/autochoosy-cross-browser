@@ -1,0 +1,37 @@
+{
+  "name": "autochoosy-cross-browser",
+  "version": "0.1.0",
+  "description": "Send matching links to Choosy automatically from Chrome, Firefox and Edge (MV3).",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "author": "synox",
+  "packageManager": "pnpm@10.29.3",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:e2e": "pnpm build && node scripts/e2e.mjs",
+    "lint": "eslint src",
+    "lint:ext": "web-ext lint --source-dir dist/firefox",
+    "format": "prettier --write src scripts",
+    "format:check": "prettier --check src scripts"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.3.10",
+    "@types/node": "^26.6.11",
+    "@typescript-eslint/eslint-plugin": "^8.75.0",
+    "@typescript-eslint/parser": "^8.75.0",
+    "esbuild": "^0.28.2",
+    "eslint": "^9.39.5",
+    "fflate": "^0.8.4",
+    "playwright": "^1.65.2",
+    "prettier": "^3.10.2",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2",
+    "web-ext": "^10.9.0"
+  }
+}
